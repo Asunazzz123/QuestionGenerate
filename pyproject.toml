@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "questiongenerate"
+version = "0.1.0"
+description = "Generate and audit Chinese math problems and review model answers and proof traces."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[project.scripts]
+questiongenerate = "questiongenerate.__main__:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+include = ["questiongenerate", "questiongenerate.*"]
+
+[tool.setuptools.package-data]
+"questiongenerate.math" = ["demo_seeds.json"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}

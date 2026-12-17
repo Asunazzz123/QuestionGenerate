@@ -1,0 +1,22 @@
+# Local data and credentials
+runs/
+.env
+.env.*
+!/.env.example
+/questiongenerate/math/router_seeds.json
+/benchmarks
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Desktop and local tools
+.DS_Store
+*.code-workspace
+.agents/
+.claude/
+skills-lock.json

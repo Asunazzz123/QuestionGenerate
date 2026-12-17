@@ -1,0 +1,50 @@
+{
+  "fiber_multiplicity": {
+    "event_id": "demo-fiber_multiplicity",
+    "topic": "algebraic_geometry",
+    "skill": "仿射纤维积、特征与分支重数",
+    "split": "train"
+  },
+  "infinitesimal_base_change": {
+    "event_id": "demo-infinitesimal_base_change",
+    "topic": "algebraic_geometry",
+    "skill": "基变换、Artin 环长度与切空间",
+    "split": "holdout"
+  },
+  "wirtinger_distance": {
+    "event_id": "demo-wirtinger_distance",
+    "topic": "complex_analysis",
+    "skill": "距离函数与 Wirtinger 导数",
+    "split": "train"
+  },
+  "vector_field_bracket": {
+    "event_id": "demo-vector_field_bracket",
+    "topic": "complex_geometry",
+    "skill": "全纯向量场的 Lie 括号",
+    "split": "train"
+  },
+  "complex_pullback": {
+    "event_id": "demo-complex_pullback",
+    "topic": "complex_geometry",
+    "skill": "光滑映射对复值微分形式的拉回",
+    "split": "train"
+  },
+  "exterior_derivative": {
+    "event_id": "demo-exterior_derivative",
+    "topic": "complex_geometry",
+    "skill": "外微分、楔积的反对称性",
+    "split": "train"
+  },
+  "real_coframe_determinant": {
+    "event_id": "demo-real_coframe_determinant",
+    "topic": "complex_geometry",
+    "skill": "复余标架实化与体积变化",
+    "split": "train"
+  },
+  "hermitian_curvature": {
+    "event_id": "demo-hermitian_curvature",
+    "topic": "complex_geometry",
+    "skill": "Hermitian 度量、局部标架与曲率",
+    "split": "holdout"
+  }
+}
